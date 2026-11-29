@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Night Loom — a quiet rotating puzzle</title>
+<style>
+  :root { color-scheme: dark; }
+  html, body { margin: 0; height: 100%; overflow: hidden; background: #10131e; }
+  #scene { display: block; width: 100vw; height: 100vh; touch-action: none; }
+  #spoken { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+</style>
+</head>
+<body>
+<canvas id="scene" aria-label="Night Loom: turn the star ring and settle each thread into its cradle"></canvas>
+<p id="spoken" role="status" aria-live="polite"></p>
+<script type="module" src="./src/session.js"></script>
+</body>
+</html>
